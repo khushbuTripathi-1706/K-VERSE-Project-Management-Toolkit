@@ -26,32 +26,72 @@ analysts, students, entrepreneurs and teams.
 
 ## Resource Library
 
-| Category | Planned Resources |
+15 reusable project management templates covering the complete project lifecycle.
+
+### 01 — Project Initiation
+
+| Template | Purpose |
 |---|---|
-| Project Initiation | Project Charter, Business Case |
-| Project Planning | WBS, Gantt Chart, Scope Statement |
-| Risk Management | Risk Register, Risk Assessment Matrix |
-| Stakeholder Management | RACI Matrix, Communication Plan |
-| Project Execution | Task Tracker, Meeting Minutes |
-| Performance Monitoring | KPI Dashboard, Status Report |
-| Project Closure | Lessons Learned, Closure Checklist |
+| [Project Charter](./templates/project-charter.md) | Define objectives, scope and deliverables |
+| [Business Case](./templates/business-case.md) | Evaluate and justify project initiatives |
 
-## Who Can Use This Toolkit?
+### 02 — Project Planning
 
-- Project managers
-- Business analysts
-- Students and researchers
-- Startup founders
-- Agile teams
-- Professionals preparing for management roles
+| Template | Purpose |
+|---|---|
+| [Scope Statement](./templates/scope-statement.md) | Define project boundaries |
+| [Work Breakdown Structure](./templates/work-breakdown-structure.md) | Decompose project deliverables |
+| [Project Schedule & Gantt Chart](./templates/project-schedule.md) | Plan timelines and milestones |
+
+### 03 — Risk Management
+
+| Template | Purpose |
+|---|---|
+| [Risk Register](./templates/risk-register.md) | Assess, prioritize and mitigate risks |
+
+### 04 — Stakeholder Management
+
+| Template | Purpose |
+|---|---|
+| [Stakeholder Register](./templates/stakeholder-register.md) | Identify stakeholders and expectations |
+| [RACI Matrix](./templates/raci-matrix.md) | Assign roles and responsibilities |
+| [Communication Plan](./templates/communication-plan.md) | Establish communication processes |
+
+### 05 — Project Execution
+
+| Template | Purpose |
+|---|---|
+| [Task Tracker](./templates/task-tracker.md) | Monitor actions and responsibilities |
+| [Meeting Minutes](./templates/meeting-minutes.md) | Record decisions and action items |
+
+### 06 — Performance Monitoring
+
+| Template | Purpose |
+|---|---|
+| [KPI Dashboard](./templates/kpi-dashboard.md) | Evaluate project performance |
+| [Status Report](./templates/status-report.md) | Communicate progress and deviations |
+
+### 07 — Project Closure
+
+| Template | Purpose |
+|---|---|
+| [Lessons Learned](./templates/lessons-learned.md) | Capture insights and improvements |
+| [Project Closure](./templates/project-closure.md) | Review deliverables and closure readiness |
+
+<div align="center">
+
+[![Browse Templates](https://img.shields.io/badge/Browse-All_15_Templates-2563EB?style=for-the-badge&logo=github)](./templates/)
+
+</div>
+
 
 ## Getting Started
 
-The resource library is currently being developed.
-Templates will be added progressively.
-
-Once available, download a template, customize it
-for your project and track your progress.
+1. Select a template from the Resource Library.
+2. Open the template on GitHub.
+3. Download or copy the Markdown content.
+4. Replace placeholders with your project information.
+5. Customize the template according to your requirements.
 
 ## Contributing
 

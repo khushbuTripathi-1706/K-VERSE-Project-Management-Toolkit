@@ -1,4 +1,6 @@
 <div align="center">
+  <img width="100%" src="./pm-toolkit-banner.gif" alt="K-VERSE Project Management Toolkit"/>
+</div>
 
 # K-VERSE | Project Management Toolkit
 
